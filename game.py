@@ -6,7 +6,7 @@ SCREEN_WIDTH  = 800
 SCREEN_HEIGHT = 600
 FPS           = 60
 
-GAME_DURATION   = 10
+GAME_DURATION   = 90
 WIN_SCORE       = 3         
 OBJECT_LIFETIME = 2.0       
 MIN_SPAWN_DELAY = 1.0       
